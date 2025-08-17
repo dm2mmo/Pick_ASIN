@@ -1,0 +1,68 @@
+{
+    "manifest_version": 3,
+    "name": "Amazon ASIN Picker",
+    "version": "1.0",
+    "description": "Click on Amazon products to collect their ASINs.",
+    "permissions": [
+        "storage",
+        "activeTab"
+    ],
+    "host_permissions": [
+        "*://*.amazon.com/*",
+        "*://*.amazon.ca/*",
+        "*://*.amazon.co.uk/*",
+        "*://*.amazon.de/*",
+        "*://*.amazon.fr/*",
+        "*://*.amazon.it/*",
+        "*://*.amazon.es/*",
+        "*://*.amazon.com.au/*",
+        "*://*.amazon.co.jp/*",
+        "*://*.amazon.in/*",
+        "*://*.amazon.com.mx/*",
+        "*://*.amazon.ae/*",
+        "*://*.amazon.cn/*",
+        "*://*.amazon.com.br/*",
+        "*://*.amazon.sg/*",
+        "*://*.amazon.nl/*"
+    ],
+    "background": {
+        "service_worker": "background.js"
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "*://*.amazon.com/*",
+                "*://*.amazon.ca/*",
+                "*://*.amazon.co.uk/*",
+                "*://*.amazon.de/*",
+                "*://*.amazon.fr/*",
+                "*://*.amazon.it/*",
+                "*://*.amazon.es/*",
+                "*://*.amazon.com.au/*",
+                "*://*.amazon.co.jp/*",
+                "*://*.amazon.in/*",
+                "*://*.amazon.com.mx/*",
+                "*://*.amazon.ae/*",
+                "*://*.amazon.cn/*",
+                "*://*.amazon.com.br/*",
+                "*://*.amazon.sg/*",
+                "*://*.amazon.nl/*"
+            ],
+            "js": ["content.js"],
+            "run_at": "document_idle"
+        }
+    ],
+    "action": {
+        "default_popup": "popup.html",
+        "default_icon": {
+            "16": "icons/icon16.png",
+            "48": "icons/icon48.png",
+            "128": "icons/icon128.png"
+        }
+    },
+    "icons": {
+        "16": "icons/icon16.png",
+        "48": "icons/icon48.png",
+        "128": "icons/icon128.png"
+    }
+}

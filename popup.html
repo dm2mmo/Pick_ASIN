@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Amazon ASIN Picker</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            width: 250px; /* Smaller popup */
+            padding: 10px;
+            background-color: #f4f4f4;
+            text-align: center;
+        }
+        h3 {
+            color: #333;
+            margin-top: 0;
+            padding-bottom: 5px;
+            border-bottom: 1px solid #eee;
+        }
+        p {
+            color: #555;
+            font-size: 0.9em;
+        }
+        .controls {
+            margin-top: 15px;
+            display: flex;
+            flex-direction: column; /* Stack buttons vertically */
+            gap: 10px;
+        }
+        button {
+            padding: 8px 12px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+            width: 100%;
+        }
+        #openFullListBtn {
+            background-color: #007bff; /* Blue */
+            color: white;
+        }
+        #openFullListBtn:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <h3>Amazon ASIN Picker</h3>
+    <p>ASINs are now collected directly on the page.</p>
+    <div class="controls">
+        <button id="openFullListBtn">Go to Amazon</button>
+    </div>
+    <script src="popup.js"></script>
+</body>
+</html>
